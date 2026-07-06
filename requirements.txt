@@ -1,0 +1,5 @@
+streamlit==1.45.1
+requests==2.32.3
+python-dotenv==1.0.1
+edge-tts==6.1.9
+aiofiles==23.2.1
